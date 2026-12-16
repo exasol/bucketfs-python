@@ -2,8 +2,8 @@
 
 ## Summary
 
-## Dependency Updates
+This release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
 
-### `dev`
+## Refactorings
 
-* Updated dependency `exasol-toolbox:12.0.0` to `13.0.0`
+* #347: Switched to Trusted Publishing
